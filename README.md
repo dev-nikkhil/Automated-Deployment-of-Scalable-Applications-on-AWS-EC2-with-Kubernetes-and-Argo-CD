@@ -1,4 +1,4 @@
-# K8s Kind Voting App
+# Voting App
 
 A comprehensive guide for setting up a Kubernetes cluster using Kind on an AWS EC2 instance, installing and configuring Argo CD, and deploying applications using Argo CD.
 
@@ -12,7 +12,6 @@ This guide covers the steps to:
 - Set up the Kubernetes Dashboard.
 - Install and configure Argo CD.
 - Connect and manage your Kubernetes cluster with Argo CD.
-
 
 ## Architecture
 
@@ -28,10 +27,6 @@ This guide covers the steps to:
 * A [.NET](/worker/) worker which consumes votes and stores them in…
 * A [Postgres](https://hub.docker.com/_/postgres/) database backed by a Docker volume
 * A [Node.js](/result) web app which shows the results of the voting in real time
-
-
-
-## Resume Description
 
 ### Project Title: 
 
